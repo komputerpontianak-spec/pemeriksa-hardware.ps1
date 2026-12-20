@@ -8,7 +8,7 @@ Write-Host 'Membaca hardware komputer, mohon tunggu...' -ForegroundColor Cyan
 
 $c = Get-CimInstance Win32_Processor | ForEach-Object {
   'CPU: ' + $_.Name.Trim() + ' (' + $_.NumberOfCores + ' core / ' + $_.NumberOfLogicalProcessors + ' thread)'
-}
+}https://www.teknisikomputerpontianak.com/p/cek-hardware.html
 
 $d = Get-PhysicalDisk -ErrorAction SilentlyContinue | ForEach-Object {
   'DISK: ' + $_.FriendlyName + ' - ' + [math]::Round($_.Size/1GB) + ' GB (' + $_.MediaType + ' / ' + $_.BusType + ')'
