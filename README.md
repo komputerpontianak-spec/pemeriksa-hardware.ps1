@@ -1,0 +1,1 @@
+# pemeriksa-hardware.ps1
