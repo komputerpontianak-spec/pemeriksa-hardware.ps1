@@ -2,7 +2,7 @@
 # Hanya MEMBACA info perangkat. Tidak mengubah apa pun dan tidak mengirim data ke server.
 
 # Alamat halaman Cek Hardware (halaman yang sudah dipublikasikan):
-$PageUrl = 'https://solusiperangkat.blogspot.com/p/cek-hardware.html'
+$PageUrl = 'https://www.teknisikomputerpontianak.com/p/cek-hardware.html'
 
 Write-Host 'Membaca hardware komputer, mohon tunggu...' -ForegroundColor Cyan
 
